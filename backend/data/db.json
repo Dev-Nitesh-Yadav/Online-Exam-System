@@ -1,0 +1,42 @@
+{
+  "exams": [
+    {
+      "id": "sample1",
+      "title": "Java Basics Quiz",
+      "description": "Covers variables, loops, datatypes",
+      "durationMinutes": 5,
+      "questions": [
+        {
+          "text": "Which is NOT a primitive in Java?",
+          "options": [
+            "int",
+            "boolean",
+            "String",
+            "double"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "text": "What does JVM stand for?",
+          "options": [
+            "Java Very Machine",
+            "Java Virtual Machine",
+            "Just Virtual Machine",
+            "Java Verified Mode"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "text": "Which keyword creates a subclass?",
+          "options": [
+            "this",
+            "implements",
+            "extends",
+            "super"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  ]
+}
